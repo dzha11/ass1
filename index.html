@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My First Practice Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #d9f1ff, #b3e5fc);
+            margin: 20px;
+            color: #333;
+        }
+        img {
+            border-radius: 15px;
+        }
+        table {
+            border-collapse: collapse;
+            width: 50%;
+        }
+        table, th, td {
+            border: 1px solid #333;
+            padding: 8px;
+            text-align: center;
+        }
+        button, input[type="submit"] {
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            border: none;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        button:hover, input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+    </style>
+    <script>
+        function greetUser() {
+            alert("bye🍌🐒");
+        }
+        function handleSubmit(event) {
+            event.preventDefault();
+            const name = document.getElementById("name").value;
+            const email = document.getElementById("email").value;
+            const color = document.getElementById("color").value;
+            alert(`Form submitted!\n\nName: ${name}\nEmail: ${email}\nFavorite Color: ${color}`);
+        }
+    </script>
+</head>
+<body>
+    <h1>Bakdaulet Rinatuly</h1>
+    <h2>SE-2419</h2>
+    <p>Web Technologies Frontend</p>
+    <hr>
+    <h3>My Hobbies</h3>
+    <ol>
+        <li>Eating</li>
+        <li>Working</li>
+        <li>Sleeping</li>
+    </ol>
+    <h3>My Favorite Websites</h3>
+    <ul>
+        <li><a href="https://www.github.com" target="_blank">GitHub</a></li>
+        <li><a href="https://www.stackoverflow.com" target="_blank">Stack Overflow</a></li>
+        <li><a href="https://www.wikipedia.org" target="_blank">Wikipedia</a></li>
+    </ul>
+    <hr>
+    <h3>My Photo</h3>
+    <img src="Изображение.jpg" alt="Monkey Photo" width="200">
+    <hr>
+    <button onclick="greetUser()">Click Me</button>
+    <hr>
+    <h3>My Weekly Class Schedule</h3>
+    <table>
+        <tr>
+            <th>Subject</th>
+            <th>Day</th>
+            <th>Time</th>
+        </tr>
+        <tr>
+            <td>Web Technologies</td>
+            <td>Monday</td>
+            <td>10:00 - 11:30</td>
+        </tr>
+        <tr>
+            <td>Programming</td>
+            <td>Wednesday</td>
+            <td>13:00 - 14:30</td>
+        </tr>
+        <tr>
+            <td>Databases</td>
+            <td>Friday</td>
+            <td>15:00 - 16:30</td>
+        </tr>
+    </table>
+    <hr>
+    <p>Today I feel not bad 🙂, tired 😴, and sleepy 😌.</p>
+    <hr>
+    <h3>Contact Me</h3>
+    <form onsubmit="handleSubmit(event)">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" value="Baha"><br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" value="bahaneloh@gmail.com"><br><br>
+        <label for="color">Favorite Color:</label>
+        <input type="color" id="color" name="color" value="#000000"><br><br>
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
